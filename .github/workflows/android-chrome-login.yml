@@ -195,7 +195,7 @@ jobs:
                 "run_id":"8-10pm-Creds-2",
                 "credential_set":"2",
                 "desired_times":"8pm-10pm",
-                "court_hierarchy":"8,2,6,10,5,7,9,4",
+                "court_hierarchy":"2,9,4,8,6,10,5,7",
                 "primary":"Matt Lim",
                 "secondary":"Tammy Yik"
               },
