@@ -187,7 +187,7 @@ jobs:
                 "run_id":"6-8pm-Creds-1",
                 "credential_set":"1",
                 "desired_times":"6pm-8pm",
-                "court_hierarchy":"2,8,6,10,5,9,4",
+                "court_hierarchy":"2,1,9,10,5,6,7",
                 "primary":"Yena Kim",
                 "secondary":"E K"
               },
