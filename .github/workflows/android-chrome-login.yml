@@ -134,8 +134,8 @@ jobs:
                 "secondary":"E K"
               },
               {
-                "run_id":"8-10pm-Creds-2",
-                "credential_set":"2",
+                "run_id":"8-10pm-Creds-1",
+                "credential_set":"1",
                 "desired_times":"8pm-10pm",
                 "court_hierarchy":"8,2,6,10,5,7,9,4",
                 "primary":"Mitch Kim",
@@ -192,8 +192,8 @@ jobs:
                 "secondary":"E K"
               },
               {
-                "run_id":"8-10pm-Creds-2",
-                "credential_set":"2",
+                "run_id":"8-10pm-Creds-1",
+                "credential_set":"1",
                 "desired_times":"8pm-10pm",
                 "court_hierarchy":"2,9,4,8,6,10,5,7",
                 "primary":"Matt Lim",
