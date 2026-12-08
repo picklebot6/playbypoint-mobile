@@ -119,6 +119,14 @@ jobs:
                 "court_hierarchy":"6,4,10,5,7",
                 "primary":"Patrick Jung",
                 "secondary":"Khoi Do"
+              },
+              {
+                "run_id":"730-930pm-Creds-4",
+                "credential_set":"4",
+                "desired_times":"7:30pm-9:30pm",
+                "court_hierarchy":"9,4,2,8,6,10,5,7",
+                "primary":"Christopher Hernandez",
+                "secondary":"Kelli Hernandez"
               }
             ]}'
 
@@ -145,9 +153,9 @@ jobs:
                 "run_id":"730-930pm-Creds-4",
                 "credential_set":"4",
                 "desired_times":"7:30pm-9:30pm",
-                "court_hierarchy":"4,9,2,8,6,10,5,7",
-                "primary":"Paul Rodriguez",
-                "secondary":"Dexter Dizon"
+                "court_hierarchy":"9,4,2,8,6,10,5,7",
+                "primary":"Christopher Hernandez",
+                "secondary":"Kelli Hernandez"
               }
             ]}'
 
@@ -203,9 +211,9 @@ jobs:
                 "run_id":"730-930pm-Creds-4",
                 "credential_set":"4",
                 "desired_times":"7:30pm-9:30pm",
-                "court_hierarchy":"4,9,2,8,6,10,5,7",
-                "primary":"Paul Rodriguez",
-                "secondary":"Dexter Dizon"
+                "court_hierarchy":"9,4,2,8,6,10,5,7",
+                "primary":"Christopher Hernandez",
+                "secondary":"Kelli Hernandez"
               },
               {
                 "run_id":"7-9pm-Creds-3",
