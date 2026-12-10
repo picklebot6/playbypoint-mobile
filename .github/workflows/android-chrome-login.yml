@@ -231,14 +231,14 @@ jobs:
               {
                 "run_id":"6-8pm-Creds-1",
                 "credential_set":"1",
-                "desired_times":"6pm-8pm",
+                "desired_times":"6pm-7:30pm",
                 "court_hierarchy":"3,4,2,1,5",
                 "primary":"Yena Kim",
                 "secondary":"Harrison Yang"
               },
               {
-                "run_id":"8-10pm-Creds-2",
-                "credential_set":"2",
+                "run_id":"8-10pm-Creds-1",
+                "credential_set":"1",
                 "desired_times":"8pm-10pm",
                 "court_hierarchy":"3,4,2,1,5",
                 "primary":"Matt Lim",
@@ -252,14 +252,14 @@ jobs:
               {
                 "run_id":"6-8pm-Creds-1",
                 "credential_set":"1",
-                "desired_times":"6pm-8pm",
+                "desired_times":"6pm-7:30pm",
                 "court_hierarchy":"4,2,3,1,5",
                 "primary":"Yena Kim",
                 "secondary":"Harrison Yang"
               },
               {
-                "run_id":"8-10pm-Creds-2",
-                "credential_set":"2",
+                "run_id":"8-10pm-Creds-1",
+                "credential_set":"1",
                 "desired_times":"8pm-10pm",
                 "court_hierarchy":"4,2,3,1,5",
                 "primary":"Matt Lim",
